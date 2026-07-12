@@ -1,0 +1,30 @@
+.transaction-table{
+    width:100%;
+    border-collapse:collapse;
+    background:#fff;
+    table-layout:fixed;
+    border-radius:10px;
+    overflow:hidden;
+}
+
+.transaction-table thead{
+    background:#1e293b;
+    color:white;
+}
+
+.transaction-table th,
+.transaction-table td{
+    padding:15px;
+    text-align:left;
+    border-bottom:1px solid #e5e7eb;
+}
+
+.transaction-table tbody tr:hover{
+    background:#f8fafc;
+}
+
+.transaction-table th:last-child,
+.transaction-table td:last-child{
+    width:70px;
+    text-align:center;
+}
